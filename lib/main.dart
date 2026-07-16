@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:insight_news/Core/Functions/go_router.dart';
-import 'package:insight_news/Core/Utiles/thems.dart';
+import 'package:insight_news/Core/Themes/thems.dart';
 import 'package:insight_news/Feutres/News/cubit/news_cubit.dart';
 
 Future<void> main() async {
