@@ -7,6 +7,11 @@ import 'package:http/http.dart' as http;
 import 'package:insight_news/Core/news_model/news_model.dart';
 
 class ApiServices {
+
+
+
+  
+// --------------------------Category News--------------------------
   Future<NewsModel?> getNewsByCategory(category) async {
     try {
       var url = Uri.parse(
@@ -29,6 +34,11 @@ class ApiServices {
     return null;
   }
 
+
+
+
+
+// --------------------------Slider News--------------------------
   Future<NewsModel?> getNewsBySlider(category) async {
     try {
       var url = Uri.parse(
@@ -50,6 +60,11 @@ class ApiServices {
     }
     return null;
   }
+
+
+
+
+
 
   // --------------------------Search News--------------------------
   Future<NewsModel?> getNewsBySearch(searchKey) async {
