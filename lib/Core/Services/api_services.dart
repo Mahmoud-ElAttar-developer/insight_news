@@ -1,5 +1,3 @@
-// ignore_for_file: strict_top_level_inference
-
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -12,7 +10,7 @@ class ApiServices {
 
   
 // --------------------------Category News--------------------------
-  Future<NewsModel?> getNewsByCategory(category) async {
+  Future<NewsModel?> getNewsByCategory(dynamic category) async {
     try {
       var url = Uri.parse(
         'https://gnews.io/api/v4/top-headlines?category=$category&lang=en&apikey=d6dcad420b6b6e241a2936a1163f16bb',
@@ -39,7 +37,7 @@ class ApiServices {
 
 
 // --------------------------Slider News--------------------------
-  Future<NewsModel?> getNewsBySlider(category) async {
+  Future<NewsModel?> getNewsBySlider(dynamic category) async {
     try {
       var url = Uri.parse(
         'https://gnews.io/api/v4/top-headlines?category=$category&lang=en&apikey=d6dcad420b6b6e241a2936a1163f16bb',
@@ -67,7 +65,7 @@ class ApiServices {
 
 
   // --------------------------Search News--------------------------
-  Future<NewsModel?> getNewsBySearch(searchKey) async {
+  Future<NewsModel?> getNewsBySearch(dynamic searchKey) async {
     try {
       var url = Uri.parse(
         'https://gnews.io/api/v4/search?q=$searchKey&example&apikey=d6dcad420b6b6e241a2936a1163f16bb',

@@ -8,6 +8,9 @@ import 'news_state.dart';
 class NewsCubit extends Cubit<NewsState> {
   NewsCubit() : super(NewsInitial());
 
+
+
+// -----------------------------Category------------------------------
   Future<void> getNewsByCategory(category) async {
     emit(NewsByCategoryLoadingState());
     try {
@@ -23,6 +26,10 @@ class NewsCubit extends Cubit<NewsState> {
     }
   }
 
+
+
+
+// -------------------------------Search-----------------------------
   Future<void> getNewsBySearch(searchText) async {
     emit(NewsBySearchLoadingState());
     try {
@@ -38,6 +45,9 @@ class NewsCubit extends Cubit<NewsState> {
     }
   }
 
+
+
+// -----------------------------Slider-------------------------------
   Future<void> getNewsBySlider(category) async {
     emit(NewsSliderLoadingState());
     try {
